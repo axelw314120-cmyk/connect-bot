@@ -1,0 +1,10 @@
+{
+  "version": "2026-04-14T00:00:00Z",
+  "files": {
+    "discord_bot.py": "https://github.com/axelw314120-cmyk/connect-bot/blob/main/discord_bot.py",
+    "extra_slash.py": "https://github.com/axelw314120-cmyk/connect-bot/blob/main/extra_slash.py",
+    "ip_info.py": "https://github.com/axelw314120-cmyk/connect-bot/blob/main/ip_info.py",
+    "version.py": "https://github.com/axelw314120-cmyk/connect-bot/blob/main/version.py",
+    "requirements.txt": "https://github.com/axelw314120-cmyk/connect-bot/blob/main/requirements.txt"
+  }
+}
